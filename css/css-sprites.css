@@ -1,0 +1,14 @@
+.css-sprite-image
+{
+background:url('/assets/image/css-sprite-combined.png') 0px -0px;
+width:90px;height:90px;
+display:inline-block;
+}
+
+.css-sprite-PaymentGateway
+{
+background:url('/assets/image/css-sprite-combined.png') -90px -62px;
+width:28px;height:28px;
+display:inline-block;
+}
+
